@@ -6,7 +6,7 @@ from .core import Aura, AuraDefiner, AuraProfile
 from .colors import AuraColor, ColorMapping
 from .exceptions import AuraDefinitionError, InvalidAttributeError
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 __author__ = "Arpit Soni"
 __email__ = "your.email@example.com"
 
