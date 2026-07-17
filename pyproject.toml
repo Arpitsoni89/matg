@@ -3,7 +3,7 @@ requires = ["setuptools>=65", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "aura-definer"
+name = "auradefiner"
 version = "1.0.0"
 description = "Aura analysis package"
 readme = "README.md"
