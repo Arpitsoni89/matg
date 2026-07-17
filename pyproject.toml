@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aura-definer"
+version = "1.0.0"
+description = "Aura analysis package"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["aura_definer*"]
